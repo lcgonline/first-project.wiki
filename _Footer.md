@@ -1,0 +1,1 @@
+Essai footer avec lien cliquable : [WF3](https://cours.wf3.fr/)
