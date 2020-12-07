@@ -1,4 +1,4 @@
-#Bienvenue sur le wiki du projet **first-project**
+# Bienvenue sur le wiki du projet **first-project**
 
 Infos pour les débutants et nouveaux arrivants pour
 - Installer le portfolio
